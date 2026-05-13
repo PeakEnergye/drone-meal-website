@@ -1,0 +1,286 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>DroneMeal by Peak Energy</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <header class="topbar">
+    <div class="container nav">
+      <a class="logo" href="#start" aria-label="DroneMeal Startseite">
+        <img src="logo.png" alt="DroneMeal Logo" />
+      </a>
+
+      <nav class="navlinks" aria-label="Hauptnavigation">
+        <a href="#restaurants">Lieferangebote</a>
+        <a href="#ablauf">So funktioniert es</a>
+        <a href="#demo">Demo</a>
+        <a href="#partner">Partner werden</a>
+      </nav>
+
+      <a class="navbutton" href="#demo">Jetzt bestellen</a>
+    </div>
+  </header>
+
+  <section class="hero" id="start">
+    <div class="container hero-grid">
+      <div class="hero-text">
+        <p class="eyebrow">Peak Energy - Hamburg Drone Delivery</p>
+        <h1>Essen per Drohne jetzt bestellen.</h1>
+        <p class="lead">
+          DroneMeal liefert Speisen schnell, warm und digital geplant per Lieferdrohne.
+          Die Demo prüft Restaurant, Lieferadresse, Reichweite und Flugzeit.
+        </p>
+
+        <div class="searchbox">
+          <span class="search-icon" aria-hidden="true"></span>
+          <input type="text" value="Hamburg HafenCity / Hammerbrook" aria-label="Lieferadresse" />
+          <a href="#restaurants">Suchen</a>
+        </div>
+
+        <div class="hero-actions">
+          <a class="btn primary" href="#demo">Demo-Bestellung starten</a>
+          <a class="btn secondary" href="#ablauf">Ablauf ansehen</a>
+        </div>
+
+        <div class="trustline" aria-label="DroneMeal Vorteile">
+          <div><strong>5-9 Min.</strong><span>geplante Lieferzeit</span></div>
+          <div><strong>10 km</strong><span>Radius je Hub und Restaurant</span></div>
+          <div><strong>digital</strong><span>Route und Timer automatisch</span></div>
+        </div>
+      </div>
+
+      <div class="hero-visual">
+        <div class="drone-card">
+          <div class="drone-shape" aria-hidden="true">
+            <span></span>
+          </div>
+          <h2>Route bereit</h2>
+          <p>Hub Hamburg -> Restaurant -> Landepad</p>
+          <div class="mini-map">
+            <span class="pin start">Hub</span>
+            <span class="route"></span>
+            <span class="pin end">Pad</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <main>
+    <section class="container section" id="restaurants">
+      <div class="section-head">
+        <p class="eyebrow">Lieferangebote</p>
+        <h2>Wähle dein Partnerrestaurant</h2>
+        <p>Restaurant auswählen, Gericht wählen, Adresse eingeben und Route berechnen.</p>
+      </div>
+
+      <div class="category-row" aria-label="Essens Kategorien">
+        <button type="button">Pizza & Pasta</button>
+        <button type="button">Burger & Pommes</button>
+        <button type="button">Sushi & Asia</button>
+      </div>
+
+      <div class="cards">
+        <article class="food-card">
+          <div class="image pizza"><span>Pizza</span></div>
+          <div class="food-content">
+            <h3>L'Osteria Hamburg</h3>
+            <p>Pizza & Pasta - sehr gut transportierbar</p>
+            <div class="meta"><span>ab 9,90 Euro</span><a href="#demo" data-restaurant="losteria">Auswählen</a></div>
+          </div>
+        </article>
+
+        <article class="food-card">
+          <div class="image burger"><span>Burger</span></div>
+          <div class="food-content">
+            <h3>Burgerlich Hamburg</h3>
+            <p>Burger & Pommes - kompakt verpackt</p>
+            <div class="meta"><span>ab 10,90 Euro</span><a href="#demo" data-restaurant="burgerlich">Auswählen</a></div>
+          </div>
+        </article>
+
+        <article class="food-card">
+          <div class="image sushi"><span>Sushi</span></div>
+          <div class="food-content">
+            <h3>Sushi & Asia HafenCity</h3>
+            <p>Sushi, Bowls & Business-Lunch</p>
+            <div class="meta"><span>ab 11,90 Euro</span><a href="#demo" data-restaurant="sushi">Auswählen</a></div>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <section class="process-section" id="ablauf">
+      <div class="container section">
+        <div class="section-head light">
+          <p class="eyebrow">Standardisierte Lieferkette</p>
+          <h2>Von der Bestellung bis zur Lieferung.</h2>
+          <p>
+            Die Plattform prüft automatisch, ob Hub, Restaurant und Zieladresse innerhalb der erlaubten Reichweite liegen.
+          </p>
+        </div>
+
+        <div class="process-grid">
+          <div class="step"><b>1</b><span>Bestellung</span></div>
+          <div class="step"><b>2</b><span>Adresscheck</span></div>
+          <div class="step"><b>3</b><span>Route</span></div>
+          <div class="step"><b>4</b><span>Start</span></div>
+          <div class="step"><b>5</b><span>Flug</span></div>
+          <div class="step"><b>6</b><span>Lieferung</span></div>
+        </div>
+      </div>
+    </section>
+
+    <section class="container section demo-wrap" id="demo">
+      <div class="demo-info">
+        <p class="eyebrow">Live-Demo</p>
+        <h2>Demo-Bestellung starten</h2>
+        <p>
+          Gib eine Hamburger Adresse ein. Die Demo erkennt hinterlegte Beispieladressen,
+          mehrere PLZ-Gebiete und Stadtteile.
+        </p>
+        <ul>
+          <li>10 km Radius ab DroneMeal Hub</li>
+          <li>10 km Radius ab gewaehltem Restaurant</li>
+          <li>Maximal 9 Minuten geplante Flugzeit</li>
+          <li>Countdown-Timer fuer freigegebene Routen</li>
+        </ul>
+      </div>
+
+      <div class="order-box">
+        <h3>Deine Bestellung</h3>
+
+        <label for="restaurant">Restaurant auswählen</label>
+        <select id="restaurant">
+          <option value="losteria">L'Osteria Hamburg</option>
+          <option value="burgerlich">Burgerlich Hamburg</option>
+          <option value="sushi">Sushi & Asia HafenCity</option>
+        </select>
+
+        <label for="meal">Gericht auswählen</label>
+        <select id="meal"></select>
+
+        <label for="drink">Getränk auswählen</label>
+        <select id="drink">
+          <option>ohne Getränk</option>
+          <option>Cola</option>
+          <option>Fanta</option>
+          <option>Wasser</option>
+          <option>Spezi</option>
+        </select>
+
+        <label for="place">Lieferadresse / Landepad</label>
+        <input id="place" type="text" list="addressExamples" value="Jungfernstieg 1, 20095 Hamburg" placeholder="Strasse, Hausnummer, PLZ Hamburg" />
+        <datalist id="addressExamples">
+          <option value="Amsinckstrasse 57-61, 20097 Hamburg"></option>
+          <option value="Jungfernstieg 1, 20095 Hamburg"></option>
+          <option value="Ueberseeboulevard 5, 20457 Hamburg"></option>
+          <option value="Reeperbahn 1, 20359 Hamburg"></option>
+          <option value="Blankenese Bahnhof, 22587 Hamburg"></option>
+          <option value="Flughafen Hamburg, 22335 Hamburg"></option>
+        </datalist>
+        <p class="form-note">Geprüft werden 10 km Radius ab DroneMeal Hub und ab Restaurant. Die Flugzeit darf maximal 9 Minuten betragen.</p>
+
+        <button type="button" id="routeButton">Route berechnen</button>
+
+        <div class="result" id="result">
+          Bereit für Routenberechnung.
+        </div>
+
+        <div class="delivery-timer timer-idle" id="deliveryTimer" aria-label="DroneMeal Liefer-Timer">
+          <div class="timer-visual">
+            <svg class="timer-ring" viewBox="0 0 120 120" aria-hidden="true">
+              <circle class="timer-ring-bg" cx="60" cy="60" r="52"></circle>
+              <circle class="timer-ring-progress" id="timerProgress" cx="60" cy="60" r="52" pathLength="100"></circle>
+            </svg>
+            <span class="timer-drone" id="timerDrone" aria-hidden="true"></span>
+            <div class="timer-center">
+              <strong id="timerTime">--:--</strong>
+              <span id="timerState">Bereit</span>
+            </div>
+          </div>
+
+          <div class="timer-track">
+            <span id="timerBar"></span>
+          </div>
+
+          <div class="timer-details">
+            <div>
+              <strong id="timerEta">-- Min.</strong>
+              <span>Ankunft</span>
+            </div>
+            <div>
+              <strong id="timerDistance">-- km</strong>
+              <span>Flugdistanz</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="container section benefits">
+      <div class="section-head">
+        <p class="eyebrow">Vorteile</p>
+        <h2>Warum DroneMeal überzeugt</h2>
+      </div>
+
+      <div class="benefit-grid">
+        <div class="benefit"><strong>Schnell</strong><span>Lieferzeit von ca. 5-9 Minuten</span></div>
+        <div class="benefit"><strong>Weniger Verkehr</strong><span>Direkte Flugrouten statt Stau</span></div>
+        <div class="benefit"><strong>Nachhaltiger</strong><span>Emissionsarme Lieferung</span></div>
+        <div class="benefit"><strong>Skalierbar</strong><span>Mehr Hubs und Drohnen möglich</span></div>
+      </div>
+    </section>
+
+    <section class="partner-section" id="partner">
+      <div class="container partner-grid">
+        <div>
+          <p class="eyebrow">B2B</p>
+          <h2>Partner werden</h2>
+          <p>
+            Restaurants können DroneMeal nutzen, um ihren Lieferservice moderner,
+            schneller und effizienter zu machen.
+          </p>
+          <a class="btn primary" href="#kontakt">Als Partner anfragen</a>
+        </div>
+
+        <div class="partner-card">
+          <h3>Für Restaurants</h3>
+          <p>Mehr Reichweite, moderner Service und ein klarer Wow-Effekt für Kunden.</p>
+          <div class="partner-list">
+            <span>Digitale Bestellungen</span>
+            <span>Automatische Routen</span>
+            <span>Tracking</span>
+            <span>Drohnenlogistik</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="container section qr-section" id="kontakt">
+      <div class="qr-card">
+        <div>
+          <p class="eyebrow">QR-Code</p>
+          <h2>Scannen und Live-Demo öffnen</h2>
+          <p>Über den QR-Code gelangen Nutzer direkt zur Website bzw. zur Bestellmöglichkeit.</p>
+          <p class="big-url">www.dronemeal.de (noch einfügen)</p>
+          <p class="team">Hamburg - Tobias, Dominik, Florian</p>
+        </div>
+        <img src="qr-code.png" alt="QR-Code zu dronemeal.de" />
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <div class="container footer-content">
+      <strong>Peak Energy</strong>
+      <span>Der naechste Schritt in der urbanen Logistik.</span>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
